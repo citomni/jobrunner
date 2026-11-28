@@ -52,11 +52,11 @@ The package is deliberately scoped. It is not a generic message queue, scheduler
 
 Start here:
 
-- [JobRunner usage guide](https://github.com/citomni/docs/blob/main/how-to/jobrunner-usage.md)
-- [JobRunner execution ownership architecture](https://github.com/citomni/docs/blob/main/concepts/JobRunner-execution-ownership.md)
-- [End-to-end smoke test](https://github.com/citomni/docs/blob/main/how-to/jobrunner-end-to-end-smoke-test.md)
+- [JobRunner usage guide](docs/usage.md)
+- [JobRunner execution ownership architecture](docs/execution-ownership.md)
+- [End-to-end smoke test](docs/end-to-end-smoke-test.md)
 
-Long-form documentation lives in the separate [`citomni/docs`](https://github.com/citomni/docs) repository.
+Long-form documentation lives in [`docs/`](docs/).
 
 This README stays focused on package purpose, installation, runtime shape, and the main public surface.
 
@@ -409,7 +409,7 @@ attempts + 1
 
 This keeps dispatch attempts separate from actual execution attempts.
 
-For the full ownership and race model, see the [execution ownership architecture](https://github.com/citomni/docs/blob/main/concepts/JobRunner-execution-ownership.md).
+For the full ownership and race model, see the [execution ownership architecture](docs/execution-ownership.md).
 
 ---
 
@@ -1023,15 +1023,15 @@ exactly as returned.
 
 For the existing app-local end-to-end smoke-test guide, see:
 
-[CitOmni JobRunner - End-to-End Smoke Test](https://github.com/citomni/docs/blob/main/how-to/jobrunner-end-to-end-smoke-test.md)
+[CitOmni JobRunner - End-to-End Smoke Test](docs/end-to-end-smoke-test.md)
 
 For current practical usage of both execution modes, see:
 
-[CitOmni JobRunner - Usage, Execution Modes, Handlers, Status, and Cancellation](https://github.com/citomni/docs/blob/main/how-to/jobrunner-usage.md)
+[CitOmni JobRunner - Usage, Execution Modes, Handlers, Status, and Cancellation](docs/usage.md)
 
 For the detailed trusted/pull ownership model, capability handoff, fencing, race handling, and fresh-process rationale, see:
 
-[JobRunner Execution Ownership Architecture](https://github.com/citomni/docs/blob/main/concepts/JobRunner-execution-ownership.md)
+[JobRunner Execution Ownership Architecture](docs/execution-ownership.md)
 
 ---
 
